@@ -1,0 +1,4 @@
+track name="out" description="TSScall TSSs"
+chr1	5000	5001	obsTSS_000000	0	+
+chr1	19950	19951	uTSS_000001	0	-
+chr1	20000	20001	uTSS_000000	0	+
